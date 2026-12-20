@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PVSettle: open-source software for photovoltaic revenue auditing, imbalance settlement analysis and curtailment screening"
+version: 0.2.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Kryszk
+    given-names: Hubert
+    orcid: "https://orcid.org/0000-0001-7105-0193"
+    affiliation: "University of Warmia and Mazury in Olsztyn"

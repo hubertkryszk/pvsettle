@@ -1,0 +1,4 @@
+# PVSettle thresholds
+ratio: 0.4            # flag if midday export < ratio x schedule
+min_forecast_mwh: 1.5  # ignore days with small schedule
+window: ['09:00', '15:45']
